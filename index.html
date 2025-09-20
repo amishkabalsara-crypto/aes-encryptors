@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AES Encryptor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1><span class="brand-purple">AES</span> ENCRYPTOR</h1>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="content">
+        <h2>AES ENCRYPTION / DECRYPTION</h2>
+        <p>Encrypt or decrypt text using AES (128, 192, or 256-bit) in GCM mode.</p>
+
+        <form onsubmit="return false;">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter password" />
+
+          <label for="plaintext">Text</label>
+          <input type="text" id="plaintext" placeholder="Enter text to encrypt or decrypt" />
+
+          <label for="aesMode">AES Mode</label>
+          <select id="aesMode">
+            <option value="128">AES-128</option>
+            <option value="192">AES-192</option>
+            <option value="256" selected>AES-256</option>
+          </select>
+
+          <div class="buttons">
+            <button type="button" class="encrypt" id="encryptBtn">Encrypt</button>
+            <button type="button" class="decrypt" id="decryptBtn">Decrypt</button>
+          </div>
+        </form>
+
+        <div class="output">
+          <h3>OUTPUT</h3>
+          <div id="output" class="output-box">Hello AES World!</div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Link to JS -->
+    <script src="aes.js"></script>
+
+    <footer>
+      © 2025 AES Encryptor. All rights reserved
+    </footer>
+  </div>
+</body>
+</html>
